@@ -52,7 +52,7 @@ jobs:
           cd /home/runner
           git clone https://gitlab.postmarketos.org/postmarketOS/pmbootstrap.git pmbootstrap
           cd pmbootstrap
-          git checkout 3.9.0
+          git checkout 3.11.0
           sudo chmod +x "/home/runner/pmbootstrap/pmbootstrap.py"
           sudo ln -sf /home/runner/pmbootstrap/pmbootstrap.py /usr/local/bin/pmbootstrap
           ls -lah /home/runner/pmbootstrap

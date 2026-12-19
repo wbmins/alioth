@@ -46,7 +46,7 @@ setup_pmbootstrap() {
     fi
     cd "$PMBOOTSTRAP_DIR"
     git fetch
-    git checkout 3.9.0
+    git checkout 3.11.0
     chmod +x pmbootstrap.py
     sudo ln -sf "$PMBOOTSTRAP_DIR/pmbootstrap.py" /usr/local/bin/pmbootstrap
     echo "pmbootstrap version:"
