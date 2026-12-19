@@ -122,7 +122,7 @@ jobs:
         run: |
           sudo mkdir -p /home/runner/.local/var/pmbootstrap/chroot_native/apks
           sudo cp /home/runner/.local/var/pmbootstrap/packages/edge/aarch64/{device-xiaomi-alioth-*.apk,firmware-xiaomi-alioth-*.apk,linux-postmarketos-qcom-sm8250-alioth-*.apk} /home/runner/.local/var/pmbootstrap/chroot_native/apks/
-          pmbootstrap chroot -- sh -c '
+          pmbootstrap chroot --add abuild -- sh -c '
           cd /apks
           apk index \
               --keys-dir /mnt/pmbootstrap/abuild-config \
