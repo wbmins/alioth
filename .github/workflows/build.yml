@@ -72,7 +72,7 @@ jobs:
           fi
           echo "Current ui:" ${{ inputs.ui || 'plasma-mobile' }}
           mkdir -p /home/runner/.local/var/pmbootstrap/cache_git
-          git clone https://gitlab.postmarketos.org/postmarketOS/pmaports.git /home/runner/.local/var/pmbootstrap/cache_git/pmaports
+          git clone https://gitlab.nura.eco/nura/pmaports.git /home/runner/.local/var/pmbootstrap/cache_git/pmaports
           echo "9" > /home/runner/.local/var/pmbootstrap/version
           # 复制设备文件
           cp -rf pmaports-alioth/device-xiaomi-alioth /home/runner/.local/var/pmbootstrap/cache_git/pmaports/device/testing/

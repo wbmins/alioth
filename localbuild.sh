@@ -64,7 +64,7 @@ configure_pmbootstrap() {
     fi
     mkdir -p "$PMOS_DIR/cache_git"
     if [ ! -d "$PMOS_DIR/cache_git/pmaports" ]; then
-        git clone https://gitlab.postmarketos.org/postmarketOS/pmaports.git \
+        git clone https://gitlab.nura.eco/nura/pmaports.git \
             "$PMOS_DIR/cache_git/pmaports"
     fi
     echo "9" > "$PMOS_DIR/version"
