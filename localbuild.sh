@@ -46,7 +46,7 @@ setup_pmbootstrap() {
     fi
     cd "$PMBOOTSTRAP_DIR"
     git fetch
-    git checkout 3.11.0
+    git checkout 3.13.1
     chmod +x pmbootstrap.py
     sudo ln -sf "$PMBOOTSTRAP_DIR/pmbootstrap.py" /usr/local/bin/pmbootstrap
     echo "pmbootstrap version:"
@@ -67,7 +67,7 @@ configure_pmbootstrap() {
         git clone https://gitlab.postmarketos.org/postmarketOS/pmaports.git \
             "$PMOS_DIR/cache_git/pmaports"
     fi
-    echo "8" > "$PMOS_DIR/version"
+    echo "9" > "$PMOS_DIR/version"
     echo "Copy device package..."
     cp -rf "$WORKSPACE/pmaports-alioth/device-xiaomi-alioth" \
         "$PMOS_DIR/cache_git/pmaports/device/testing/"

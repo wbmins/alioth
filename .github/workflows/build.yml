@@ -52,7 +52,7 @@ jobs:
           cd /home/runner
           git clone https://gitlab.postmarketos.org/postmarketOS/pmbootstrap.git pmbootstrap
           cd pmbootstrap
-          git checkout 3.11.0
+          git checkout 3.13.1
           sudo chmod +x "/home/runner/pmbootstrap/pmbootstrap.py"
           sudo ln -sf /home/runner/pmbootstrap/pmbootstrap.py /usr/local/bin/pmbootstrap
           ls -lah /home/runner/pmbootstrap
@@ -73,7 +73,7 @@ jobs:
           echo "Current ui:" ${{ inputs.ui || 'plasma-mobile' }}
           mkdir -p /home/runner/.local/var/pmbootstrap/cache_git
           git clone https://gitlab.postmarketos.org/postmarketOS/pmaports.git /home/runner/.local/var/pmbootstrap/cache_git/pmaports
-          echo "8" > /home/runner/.local/var/pmbootstrap/version
+          echo "9" > /home/runner/.local/var/pmbootstrap/version
           # 复制设备文件
           cp -rf pmaports-alioth/device-xiaomi-alioth /home/runner/.local/var/pmbootstrap/cache_git/pmaports/device/testing/
           # 复制驱动文件
